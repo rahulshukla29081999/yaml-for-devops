@@ -1,34 +1,3 @@
-# --->Yaml - Its is human readable config file format..
-# -->Data Serialization format used for -->
-# --> configuration files(config file)
-# --->Data exchange between languages.
-# yaml = config file ka format hai jo human readable hota hai.
-# yaml = data/config file ke liye use hota hai.
-# yaml = yaml ka kaam insaan ko easily samajh aane wale tarike se setting likhna hota hai.
-#  --> yaml is n not Markup language like HTML, XML.
-#  --> yaml is data serialization language.
-
-#  Basic syntax and  rules of YAML file:-
-
-#  1. Indentation:->Yaml uses indentation for hirerarchy.Indentation is done using spaces, not by Tabs.
-#  spaces -->yes
-#  tabs-->No
-
-#  2. Colons & Dashes:->
-#  Colons(:)-> Separate keys & Values.
-#  Dashes(-)-> Denotes items in a list.
-#  Comments:-> Comments in YAML start with the hash symbol (#) and continue to the end of the line.
-
-#  Yaml Used in :-> 1.Docker 
-#                   2.Kubernetes
-#                   3.CI/CD Pipelines
-#                   4.Configuration management tools like Ansible, Puppet, Chef etc.
-#                   5.YAML files in various applications and frameworks
-
-
-
-
-
 
 Developer: # Parent 
 Developer1:
